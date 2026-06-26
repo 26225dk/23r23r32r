@@ -1,0 +1,204 @@
+html {
+  box-sizing: border-box;
+  min-height: 100%;
+  height: auto;
+  overflow-x: hidden; 
+  overflow-y: auto;  
+}
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+body {
+  border: 1vw solid #750504;
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.topnav {
+  background-color: #000000;
+  align-items: center;
+}
+
+
+
+.nav-links { 
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  min-width: 0;
+  font-size: 0.95rem;
+}
+
+.nav-links a {
+  color: #f2f2f2;
+  padding: 0.65rem 0.75rem;
+  text-decoration: none;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.enneagram-logo {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  background-color: white;
+   border: 2px solid white; 
+}
+
+.enneagram-logo img {
+  width: 100%;
+  height: auto;  
+  display: block;
+}
+
+.beige-bg {
+  background-color: #fff4de;
+  text-align: center;
+  border-radius: 20px;
+  padding: 30px 15px 60px;
+  max-width: min(1200px, calc(100% - 4vw)); /* Makes sure it doesn't exceed the viewport width minus borders */
+  margin: 1rem auto 0;
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.white-q {
+  background-color: white;
+  border-radius: 20px;
+  padding: 50px 45px;
+  max-width: 100%;
+  width: 90%;
+  margin: 0 auto;
+  flex-shrink: 0;
+}
+
+.questions {
+  text-align: center;
+  font-size: 40px;
+  margin: 0 0 24px;
+}
+
+
+.answer-btns {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.answer-btn {
+  width: 75px;
+  height: 75px;
+  border: none;
+  border-radius: 50%;
+}
+
+.answer-btn:hover {
+  transform: translateY(-5px);
+}
+
+.answer-btn.strongly-disagree {
+  width: 100px;
+  height: 100px;
+  background-color: #8B0000;
+}
+
+.answer-btn.disagree {
+  width: 80px;
+  height: 80px;
+  background-color: #c83b3b;
+}
+
+.answer-btn.slightly-disagree {
+  width: 65px;
+  height: 65px;
+  background-color: #eb7979;
+}
+
+.answer-btn.neutral {
+  width: 50px;
+  height: 50px;
+  background-color: #d5d5d5;
+  color: white;
+}
+
+.answer-btn.slightly-agree {
+  width: 65px;
+  height: 65px;
+  background-color: #A0E8A0;
+}
+
+.answer-btn.agree {
+  width: 80px;
+  height: 80px;
+  background-color: #3fbf3f;
+}
+
+.answer-btn.strongly-agree {
+  width: 100px;
+  height: 100px;
+  background-color: #008B00;
+}
+
+
+.back-btn {
+  background-color: black;
+  padding: 1% 2%;
+  border-radius: 100px;
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  font-size: 12px;
+  color: white;
+}
+
+.back-txt {
+  color: white;
+  margin: 0;
+  font-size: 22px;
+}
+
+.next-btn {
+  background-color: black;
+  padding: 1% 2%;
+  border-radius: 100px;
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  font-size: 12px;
+  color: white;
+}
+
+.next-txt {
+  color: white;
+  margin: 0;
+  font-size: 22px;
+}
+
+
+.topnav input[type=text] {
+  float: none;
+  margin: 0;
+  font-size: 0.95rem;
+  min-width: 140px;
+  max-width: 240px;
+  padding: 0.65rem 1rem;
+ 
+}
+
+
