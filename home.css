@@ -108,50 +108,31 @@ body {
   border-radius: 50%;
 }
 
-.answer-btn:hover {
-  transform: translateY(-5px);
-}
-
 .answer-btn.strongly-disagree {
-  width: 100px;
-  height: 100px;
   background-color: #8B0000;
 }
 
 .answer-btn.disagree {
-  width: 80px;
-  height: 80px;
   background-color: #c83b3b;
 }
 
 .answer-btn.slightly-disagree {
-  width: 65px;
-  height: 65px;
   background-color: #eb7979;
 }
 
 .answer-btn.neutral {
-  width: 50px;
-  height: 50px;
   background-color: #d5d5d5;
-  color: white;
 }
 
 .answer-btn.slightly-agree {
-  width: 65px;
-  height: 65px;
   background-color: #A0E8A0;
 }
 
 .answer-btn.agree {
-  width: 80px;
-  height: 80px;
   background-color: #3fbf3f;
 }
 
 .answer-btn.strongly-agree {
-  width: 100px;
-  height: 100px;
   background-color: #008B00;
 }
 
